@@ -1,1 +1,1 @@
-
+Contains additional details on the HyIFT prediction tool, including the graphical user interface and input-validation procedures. It also contains model benchmarking details and evaluation of hydrogen storage parameters using the FCFNN-TLBO model and PySR/HyIFT.
